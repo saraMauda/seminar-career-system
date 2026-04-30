@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "SchedulingService": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://127.0.0.1:5270",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "SCHEDULING_DB_CS": "Server=(localdb)\\MSSQLLocalDB;Database=SchedulingDB;Trusted_Connection=True;TrustServerCertificate=True",
+        "RABBITMQ_HOST": "localhost",
+        "JWT_SECRET": "DevelopmentOnly_SchedulingService_JwtSecret_Min32Chars!"
+      }
+    }
+  }
+}

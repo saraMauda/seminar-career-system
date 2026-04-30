@@ -1,0 +1,17 @@
+D:\Users\User\Documents\getWay project\_verify_build2\leg\Microservices.Contracts.Legacy.deps.json
+D:\Users\User\Documents\getWay project\_verify_build2\leg\Microservices.Contracts.Legacy.dll
+D:\Users\User\Documents\getWay project\_verify_build2\leg\Microservices.Contracts.Legacy.pdb
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\obj\Debug\net7.0\Microservices.Contracts.Legacy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\obj\Debug\net7.0\Microservices.Contracts.Legacy.AssemblyInfoInputs.cache
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\obj\Debug\net7.0\Microservices.Contracts.Legacy.AssemblyInfo.cs
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\obj\Debug\net7.0\Microservices.Contracts.Legacy.csproj.CoreCompileInputs.cache
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\obj\Debug\net7.0\Microservices.Contracts.Legacy.dll
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\obj\Debug\net7.0\refint\Microservices.Contracts.Legacy.dll
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\obj\Debug\net7.0\Microservices.Contracts.Legacy.pdb
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\obj\Debug\net7.0\ref\Microservices.Contracts.Legacy.dll
+D:\Users\User\Documents\getWay project\_verify_build2\mkt\Microservices.Contracts.Legacy.deps.json
+D:\Users\User\Documents\getWay project\_verify_build2\mkt\Microservices.Contracts.Legacy.dll
+D:\Users\User\Documents\getWay project\_verify_build2\mkt\Microservices.Contracts.Legacy.pdb
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\bin\Debug\net7.0\Microservices.Contracts.Legacy.deps.json
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\bin\Debug\net7.0\Microservices.Contracts.Legacy.dll
+D:\Users\User\Documents\getWay project\Microservices.Contracts.Legacy\bin\Debug\net7.0\Microservices.Contracts.Legacy.pdb

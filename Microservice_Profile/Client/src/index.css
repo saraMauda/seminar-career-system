@@ -1,0 +1,1195 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f6f8fb;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.top-nav nav {
+  display: flex;
+  gap: 12px;
+}
+
+.top-nav a {
+  color: #155eef;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.top-nav a:hover {
+  text-decoration: underline;
+}
+
+.page-content {
+  background: #ffffff;
+  border: 1px solid #d5d9e2;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 14px;
+}
+
+/* תוכן ראשי (מעל הפוטר) — קומפקטי יותר; הדר ופוטר לא מושפעים */
+.layout-main .page h2 {
+  font-size: 1.35rem;
+  margin: 0.35rem 0 0.45rem;
+}
+
+.layout-main .page > p {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  margin: 0.35rem 0;
+}
+
+.page button {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: 1px solid #c7cddb;
+  border-radius: 8px;
+  background: #f5f0ee;
+  cursor: pointer;
+}
+
+/* כפתורי MUI בתוך עמודים עם מחלקת .page — אותו מראה */
+.page .MuiButton-root,
+.page .MuiIconButton-root {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: 1px solid #c7cddb;
+  border-radius: 8px;
+  background: #f5f0ee;
+  cursor: pointer;
+  box-shadow: none;
+  color: #141210;
+  font-weight: 600;
+}
+
+.page .MuiIconButton-root {
+  padding: 8px;
+}
+
+.page .MuiButton-root:hover,
+.page .MuiIconButton-root:hover {
+  background: #ebe4e0;
+  box-shadow: none;
+}
+
+.page .MuiButton-root.Mui-disabled,
+.page .MuiIconButton-root.Mui-disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 360px;
+}
+
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-weight: 600;
+}
+
+.login-form input {
+  border: 1px solid #c7cddb;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.profile-card {
+  border: 1px solid #e1e5ee;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 0;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(16, 24, 40, 0.06);
+}
+
+.skills-list {
+  margin: 8px 0 0;
+  padding-inline-start: 18px;
+}
+
+.error-text {
+  color: #b42318;
+  margin: 2px 0;
+}
+
+.success-text {
+  color: #027a48;
+  margin: 2px 0;
+}
+
+.projects-section {
+  margin-top: 12px;
+}
+
+.projects-section h3 {
+  margin-bottom: 10px;
+}
+
+.projects-section--inline {
+  margin-top: 20px;
+}
+
+.projects-section__list-title {
+  margin: 16px 0 10px;
+  font-size: 1.05rem;
+  color: #0f3fa8;
+}
+
+.skills-portfolio-card h3 {
+  margin-top: 0;
+}
+
+.skills-portfolio-block {
+  margin-top: 4px;
+}
+
+.skills-portfolio-subtitle {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  color: #1d2939;
+}
+
+.skills-portfolio-hint {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.skills-portfolio-hint code {
+  font-size: 13px;
+}
+
+.portfolio-divider {
+  border: none;
+  border-top: 1px solid #dce2ee;
+  margin: 20px 0 18px;
+}
+
+.portfolio-block {
+  padding-top: 4px;
+}
+
+/* —— Portfolio (תיק עבודות) layout —— */
+.portfolio-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.portfolio-add-panel {
+  border: 1px dashed #c7cddb;
+  border-radius: 12px;
+  padding: 22px 18px;
+  background: #f5f0ef6e;
+  box-shadow: none;
+}
+
+.portfolio-add-panel__header {
+  margin-bottom: 12px;
+}
+
+.portfolio-add-panel__title {
+  margin: 0 0 6px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #101828;
+}
+
+.portfolio-add-panel__hint {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.portfolio-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 14px;
+  margin-bottom: 4px;
+}
+
+.portfolio-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #344054;
+  min-width: 0;
+}
+
+.portfolio-field input {
+  border: 1px solid #c7cddb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  font-weight: 400;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.portfolio-field input:focus {
+  outline: none;
+  border-color: #155eef;
+  box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.14);
+}
+
+.portfolio-field--span-2 {
+  grid-column: 1 / -1;
+}
+
+.portfolio-field--full {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.portfolio-upload-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.portfolio-file-pill {
+  font-size: 0.8125rem;
+  color: #1742a0;
+  background: #eef4ff;
+  border: 1px solid #c7d6fb;
+  border-radius: 999px;
+  padding: 6px 12px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.portfolio-form-actions {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e8ecf4;
+}
+
+.portfolio-projects-panel {
+  background: #ffffff;
+  border: 1px solid #e8ecf4;
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.portfolio-projects-panel__head {
+  margin-bottom: 12px;
+}
+
+.portfolio-projects-panel__title {
+  margin: 0 0 4px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #101828;
+}
+
+.portfolio-projects-panel__subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.projects-empty {
+  border: 1px dashed #c7cddb;
+  border-radius: 12px;
+  padding: 22px 18px;
+  text-align: center;
+  background: #f5f0ef6e;
+}
+
+.projects-empty__text {
+  margin: 0;
+  color: #667085;
+  font-size: 0.9375rem;
+}
+
+.profile-form-cover {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+
+.profile-form-cover input[type='file'] {
+  font-size: 14px;
+}
+
+/* בחירת קובץ — כפתור מעוצב */
+.file-picker {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.file-picker__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.file-picker__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: 2px solid #93c5fd;
+  background: linear-gradient(180deg, #eff6ff 0%, #dbeafe 100%);
+  color: #1e3a8a;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.12s ease;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.12);
+}
+
+.file-picker__btn:hover {
+  border-color: #2563eb;
+  background: linear-gradient(180deg, #dbeafe 0%, #bfdbfe 100%);
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.2);
+  transform: translateY(-1px);
+}
+
+.file-picker__btn:active {
+  transform: translateY(0);
+}
+
+.file-picker__input:focus-visible + .file-picker__btn,
+.file-picker__btn:focus-within {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 2px;
+}
+
+.file-picker__input:disabled + .file-picker__btn {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.portfolio-upload-row--stack {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.portfolio-upload-caption {
+  font-weight: 600;
+  color: #344054;
+  font-size: 0.875rem;
+}
+
+.profile-save-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #e8ecf4;
+}
+
+.files-intro {
+  margin: 6px 0 0;
+  font-size: 0.875rem;
+}
+
+.project-github {
+  margin: 6px 0 0;
+  font-size: 14px;
+}
+
+.project-github a {
+  color: #155eef;
+  font-weight: 600;
+}
+
+.project-card__delete {
+  margin-top: 0;
+  width: 100%;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.project-card {
+  border: 1px solid #e4e7ec;
+  border-radius: 14px;
+  padding: 0;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(16, 24, 40, 0.06);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card:hover {
+  border-color: #c7d6fb;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.08);
+}
+
+.project-card__media {
+  flex-shrink: 0;
+}
+
+.project-card__body {
+  flex: 1 1 auto;
+  padding: 14px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+}
+
+.project-card__title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #101828;
+  line-height: 1.35;
+}
+
+.project-card__desc {
+  margin: 0;
+  color: #475467;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.project-card__actions {
+  padding: 0 14px 12px;
+  margin-top: auto;
+}
+
+.project-image {
+  width: 100%;
+  height: 132px;
+  object-fit: cover;
+  border-radius: 0;
+  background: #f5f0ef;
+  display: block;
+}
+
+.project-image--placeholder {
+  display: grid;
+  place-items: center;
+  color: #667085;
+  font-size: 14px;
+}
+
+/* אזור פרופיל — כיוון עברית (מימין לשמאל) */
+.profile-area.page {
+  direction: rtl;
+  text-align: start;
+  unicode-bidi: isolate;
+}
+
+.profile-area__header {
+  position: relative;
+  margin-bottom: 16px;
+  padding: 8px 0 6px;
+  min-height: 72px;
+}
+
+.profile-area__header-logout-wrap {
+  position: absolute;
+  top: 8px;
+  inset-inline-start: 0;
+  z-index: 1;
+}
+
+.profile-area__header-center {
+  text-align: center;
+  margin: 0 auto;
+  max-width: 40rem;
+  padding-inline: 12px;
+}
+
+.profile-area__title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #101828;
+  letter-spacing: -0.02em;
+}
+
+.profile-area__subtitle {
+  margin: 6px 0 0;
+  color: #475467;
+  line-height: 1.5;
+  font-size: 0.875rem;
+}
+
+.profile-area__content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.profile-sidebar {
+  background: #ffffff;
+  border: 1px solid #dce2ee;
+  border-radius: 12px;
+  padding: 8px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
+  position: sticky;
+  top: 68px;
+  z-index: 2;
+  box-shadow: 0 4px 14px rgba(16, 24, 40, 0.04);
+}
+
+/* כפתורי ניווט — עיצוב דרך MUI Button */
+
+.profile-panel {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+}
+
+.profile-form-grid label,
+.profile-form-textarea {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.profile-form-grid input,
+.profile-form-textarea textarea,
+.chat-editor textarea,
+.skills-row__years input {
+  border: 1px solid #c7cddb;
+  border-radius: 10px;
+  padding: 8px 11px;
+  font: inherit;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.profile-form-grid input:focus,
+.profile-form-textarea textarea:focus,
+.skills-row__years input:focus {
+  outline: none;
+  border-color: #155eef;
+  box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.14);
+}
+
+.profile-form-textarea {
+  margin-top: 10px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  border: none;
+  border-radius: 10px;
+  background: #155eef;
+  color: #ffffff;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+  transition: background-color 0.16s ease, transform 0.12s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #124ecc;
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+  border: 1px solid #c7cddb;
+  border-radius: 10px;
+  background: #f8faff;
+  color: #155eef;
+  padding: 8px 12px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 38px;
+}
+
+.btn-secondary:hover {
+  background: #eef2ff;
+}
+
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #fecdca;
+  border-radius: 10px;
+  background: #fef3f2;
+  color: #b42318;
+  padding: 8px 12px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 38px;
+}
+
+.btn-danger:hover {
+  background: #fee4e2;
+}
+
+.resume-preview-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.resume-preview-header h3 {
+  margin: 0;
+}
+
+.muted-text {
+  color: #667085;
+}
+
+.skills-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 14px 0 18px;
+}
+
+.skills-add-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.skills-add-row input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #c7cddb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.skills-add-row input:focus {
+  outline: none;
+  border-color: #155eef;
+  box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.14);
+}
+
+.manual-skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+
+.manual-skill-chip {
+  border: 1px solid #c7d6fb;
+  background: #f5f8ff;
+  color: #1742a0;
+  border-radius: 999px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.manual-skill-chip:hover {
+  background: #e8efff;
+}
+
+.skills-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid #dce2ee;
+  border-radius: 10px;
+  background: #fff;
+  padding: 12px;
+  align-items: center;
+}
+
+.skills-row__name {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skills-row__years {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.skills-row__years input {
+  width: 84px;
+}
+
+.files-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-upload input {
+  display: none;
+}
+
+.files-table-wrap {
+  overflow-x: auto;
+}
+
+.files-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.files-table th,
+.files-table td {
+  border-bottom: 1px solid #e1e5ee;
+  padding: 12px 10px;
+  text-align: start;
+  vertical-align: middle;
+}
+
+.file-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.file-actions .MuiButton-root {
+  margin: 0;
+}
+
+.status-card {
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin: 0 0 10px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  font-size: 0.9375rem;
+}
+
+.status-card--success {
+  color: #0f5132;
+  background: #ecfdf3;
+  border-color: #a6f4c5;
+}
+
+.status-card--error {
+  color: #b42318;
+  background: #fef3f2;
+  border-color: #fecdca;
+}
+
+.ai-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(300px, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+/* —— AI Studio chat (bot-style layout) —— */
+.ai-chat-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+  max-height: min(68vh, 620px);
+  border: 1px solid #e1e5ee;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 48px);
+  overflow: hidden;
+}
+
+.ai-chat-header {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 14px;
+  border-bottom: 1px solid #e8ecf4;
+  background: #fff;
+}
+
+.ai-chat-header__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(108deg, #000000 0%, #000000 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ai-chat-header__title {
+  margin: 0 0 2px;
+  font-size: 1.02rem;
+}
+
+.ai-chat-header__subtitle {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.45;
+  color: #667085;
+}
+
+.ai-chat-thread {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #f5f0ef;
+}
+
+.ai-chat-empty {
+  margin: 0;
+  text-align: center;
+  padding: 16px 10px;
+  font-size: 0.875rem;
+}
+
+.ai-chat-row {
+  display: flex;
+  gap: 10px;
+  max-width: 100%;
+}
+
+.ai-chat-row--user {
+  flex-direction: row-reverse;
+}
+
+.ai-chat-row__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8ecf4;
+  color: #475467;
+}
+
+.ai-chat-row--user .ai-chat-row__avatar {
+  background: #7d7d7d;
+  color: #d6d0ce;
+}
+
+.ai-chat-row--assistant .ai-chat-row__avatar {
+  background: #000000;
+  color: #d2cdcc;
+}
+
+.ai-chat-bubble-wrap {
+  min-width: 0;
+  max-width: min(86%, 560px);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ai-chat-row--user .ai-chat-bubble-wrap {
+  align-items: flex-end;
+}
+
+.ai-chat-bubble-meta {
+  font-size: 10px;
+  line-height: 1.3;
+  color: #98a2b3;
+  padding-inline: 4px;
+}
+
+.ai-chat-bubble {
+  border-radius: 12px;
+  padding: 8px 12px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
+}
+
+.ai-chat-bubble__text {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #101828;
+}
+
+.ai-chat-bubble--assistant {
+  background: #fff;
+  border: 1px solid #e4e7ec;
+  border-bottom-left-radius: 4px;
+}
+
+.ai-chat-bubble--user {
+  background: linear-gradient(135deg, #000000 0%, #000000 100%);
+  border: none;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.ai-chat-bubble--user .ai-chat-bubble__text {
+  color: #fff;
+}
+
+.ai-chat-composer {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  padding: 10px;
+  border-top: 1px solid #e8ecf4;
+  background: #fff;
+}
+
+.ai-chat-input {
+  flex: 1;
+  resize: none;
+  border: 1px solid #d0d5dd;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: inherit;
+  line-height: 1.45;
+  min-height: 44px;
+  max-height: 120px;
+}
+
+.ai-chat-input:focus {
+  outline: none;
+  border-color: #155eef;
+  box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.15);
+}
+
+.ai-chat-send {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border: 3px solid #1e40af;
+  border-radius: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow:
+    0 2px 0 #1e3a8a,
+    0 6px 16px rgba(37, 99, 235, 0.45);
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease,
+    background 0.12s ease,
+    border-color 0.12s ease;
+}
+
+.ai-chat-send svg {
+  color: #ffffff;
+  fill: currentColor;
+}
+
+.ai-chat-send:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #1d4ed8;
+  border-color: #1e3a8a;
+  box-shadow:
+    0 3px 0 #172554,
+    0 10px 24px rgba(37, 99, 235, 0.5);
+}
+
+.ai-chat-send:disabled {
+  background: #cbd5e1;
+  border-color: #94a3b8;
+  color: #64748b;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  opacity: 1;
+}
+
+.ai-chat-send:disabled svg {
+  color: #475569;
+}
+
+.ai-chat-send__spinner {
+  width: 22px;
+  height: 22px;
+  border: 3px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: ai-chat-spin 0.7s linear infinite;
+}
+
+.ai-chat-send:disabled .ai-chat-send__spinner {
+  border-color: rgba(71, 85, 105, 0.35);
+  border-top-color: #475569;
+}
+
+.Mui-disabled .ai-chat-send__spinner {
+  border-color: rgba(71, 85, 105, 0.35);
+  border-top-color: #475569;
+}
+
+@keyframes ai-chat-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.resume-preview {
+  min-height: 400px;
+  max-height: min(68vh, 620px);
+  overflow: auto;
+  border: 1px solid #dce2ee;
+  border-radius: 10px;
+  background: #fff;
+  margin: 0;
+  white-space: pre-wrap;
+  padding: 11px;
+  line-height: 1.5;
+  font-size: 0.8125rem;
+}
+
+@media (max-width: 980px) {
+  .profile-area__header {
+    min-height: 0;
+    padding-top: 0;
+  }
+
+  .profile-area__header-logout-wrap {
+    position: static;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 14px;
+  }
+
+  .profile-area__content {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-sidebar {
+    flex-direction: row;
+    overflow-x: auto;
+    position: static;
+    top: auto;
+    padding: 10px;
+  }
+
+  .skills-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .skills-row__years {
+    justify-content: space-between;
+  }
+
+  .skills-add-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .portfolio-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-field--span-2 {
+    grid-column: auto;
+  }
+
+  .portfolio-add-panel,
+  .portfolio-projects-panel {
+    padding: 14px 12px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-chat-panel,
+  .resume-preview {
+    min-height: 300px;
+    max-height: none;
+  }
+}

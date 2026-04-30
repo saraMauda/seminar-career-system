@@ -1,0 +1,5 @@
+D:\Users\User\Documents\getWay project\Microservices.Contracts\obj\Debug\netstandard2.0\Microservices.Contracts.csproj.AssemblyReference.cache
+D:\Users\User\Documents\getWay project\Microservices.Contracts\obj\Debug\netstandard2.0\Microservices.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\User\Documents\getWay project\Microservices.Contracts\obj\Debug\netstandard2.0\Microservices.Contracts.AssemblyInfoInputs.cache
+D:\Users\User\Documents\getWay project\Microservices.Contracts\obj\Debug\netstandard2.0\Microservices.Contracts.AssemblyInfo.cs
+D:\Users\User\Documents\getWay project\Microservices.Contracts\obj\Debug\netstandard2.0\Microservices.Contracts.csproj.CoreCompileInputs.cache
